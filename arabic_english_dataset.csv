@@ -1,0 +1,4 @@
+text,language,sentiment
+"انا بحب ال AI جدا, it's amazing",arabic-english,positive
+"الشغل ده صعب اوي but I will learn it",arabic-english,neutral
+"الموديل ده بيخرف كتير, very bad",arabic-english,negative
